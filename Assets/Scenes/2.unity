@@ -468,7 +468,7 @@ MonoBehaviour:
   dogruEfekti: {fileID: 4286749911443537064, guid: 6819105b0ca36fe4e9413907a35315a2, type: 3}
   tutmaSesi: {fileID: 8300000, guid: 2f8bba29072cc4d4db7ea1fd84b2a964, type: 3}
   dogruSesi: {fileID: 8300000, guid: 9c12c7ebcc418eb429b366b4690954fd, type: 3}
-  yanlisSesi: {fileID: 0}
+  yanlisSesi: {fileID: 8300000, guid: 56ddfea6af16fdb42b5a99d67416a48d, type: 3}
 --- !u!82 &326199833
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1458,7 +1458,7 @@ MonoBehaviour:
   dogruEfekti: {fileID: 4286749911443537064, guid: 6819105b0ca36fe4e9413907a35315a2, type: 3}
   tutmaSesi: {fileID: 8300000, guid: 2f8bba29072cc4d4db7ea1fd84b2a964, type: 3}
   dogruSesi: {fileID: 8300000, guid: 9c12c7ebcc418eb429b366b4690954fd, type: 3}
-  yanlisSesi: {fileID: 0}
+  yanlisSesi: {fileID: 8300000, guid: 56ddfea6af16fdb42b5a99d67416a48d, type: 3}
 --- !u!82 &1341977644
 AudioSource:
   m_ObjectHideFlags: 0
